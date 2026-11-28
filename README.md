@@ -25,7 +25,8 @@ Me chamo **Gustavo Duara**, tenho 19 anos e sou natural de **Rio do Sul**.
 
 - 🎓 Cursando **Ciência da Computação** no **IFSC**
 - 🏅 Concluí a formação da **Academia do Programador** em 2025
-- 🔭 Atualmente construindo um **sistema de gestão para locadoras de veículos** (veja abaixo)
+- ✅ Concluí o **SerraDrive**, um sistema de gestão para locadoras de veículos (veja abaixo)
+- 🔭 Em produção agora: **Poke Lab** e **VitrinePro**, projetos com **interface 3D para comércios**
 - 🌱 Estudando arquitetura de software, boas práticas e desenvolvimento full stack
 
 ---
@@ -45,12 +46,20 @@ Me chamo **Gustavo Duara**, tenho 19 anos e sou natural de **Rio do Sul**.
 
 ## 🚀 Projeto em destaque
 
-<a href="https://github.com/gustavoduara/LocadoraVeiculos2026">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavoduara&repo=LocadoraVeiculos2026&theme=tokyonight&hide_border=true" alt="Repositório LocadoraVeiculos2026" />
+<a href="https://github.com/gustavoduara/SerraDrive">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavoduara&repo=SerraDrive&theme=tokyonight&hide_border=true" alt="Repositório SerraDrive" />
 </a>
 
-**🚗 Locadora de Veículos** — sistema web para gestão de locadoras, com API em **.NET 8** e front-end em **Angular 20**.
-Multiempresa (cada locadora vê só os próprios dados), acesso por perfil (administrador e funcionário), autenticação com **JWT** e arquitetura em camadas com **CQRS**.
+**🚗 SerraDrive** (concluído): sistema web para gestão de locadoras de veículos, com API em **.NET 10** e front-end em **Angular 20**.
+Multiempresa (cada locadora vê só os próprios dados), acesso por perfil, reservas online, chat em tempo real, autenticação com **JWT** e testes automatizados.
+
+---
+
+## 🔭 Em produção
+
+**🥗 [Poke Lab](https://github.com/gustavoduara/poke-lab)**: site de restaurante de poke com um montador de bowl em **3D**, em que a pessoa escolhe cada ingrediente e vê o pedido sendo montado. Feito com **React**, **TypeScript** e **Three.js**.
+
+**🛍️ [VitrinePro](https://github.com/gustavoduara/VitrinePro)**: vitrine interativa para lojas, com interface 3D voltada ao comércio.
 
 ---
 
